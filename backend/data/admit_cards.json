@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "examName": "UP Police SI Written Test 2025",
+    "examDate": "2025-02-15",
+    "organization": "Uttar Pradesh Police Recruitment & Promotion Board",
+    "totalPosts": "4543",
+    "admitCardDate": "2025-01-10",
+    "downloadLink": "https://uppbpb.gov.in/admit-cards",
+    "date": "2025-01-10",
+    "category": "Police",
+    "isNew": true
+  },
+  {
+    "id": "2",
+    "examName": "SSC CHSL 2025 Tier-1 Exam",
+    "examDate": "2025-03-10",
+    "organization": "Staff Selection Commission",
+    "totalPosts": "7500",
+    "admitCardDate": "2025-01-20",
+    "downloadLink": "https://ssc.nic.in/admit-cards",
+    "date": "2025-01-20",
+    "category": "Government Jobs",
+    "isNew": false
+  }
+]

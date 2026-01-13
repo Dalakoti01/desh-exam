@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "examName": "UP Police SI Final Result 2025",
+    "resultType": "Final Result",
+    "organization": "Uttar Pradesh Police Recruitment & Promotion Board",
+    "totalPosts": "4543",
+    "resultDate": "2025-01-05",
+    "downloadLink": "https://uppbpb.gov.in/results",
+    "date": "2025-01-05",
+    "category": "Police",
+    "isNew": true
+  },
+  {
+    "id": "2",
+    "examName": "SSC CGL 2024 Final Result",
+    "resultType": "Final Result",
+    "organization": "Staff Selection Commission",
+    "totalPosts": "7500",
+    "resultDate": "2025-02-15",
+    "downloadLink": "https://ssc.nic.in/results",
+    "date": "2025-02-15",
+    "category": "Government Jobs",
+    "isNew": false
+  }
+]
